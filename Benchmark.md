@@ -14,9 +14,13 @@ Copy context_func.py into the benchmark directory
 # Run Eager Mode Benchmark
 ## 1.1 Before running, ask the user for:
 `Model name` (e.g., nanogpt, resnet50, ...)
+
 `Batch size` (--bs, e.g., 256)
+
 `Precision/dtype` (--precision, e.g., fp16, fp32, bf16, amp)
+
 `Test mode` (--test, e.g., eval for inference, train for training)
+
 ## 1.2 Run the benchmark
 `python run.py <model> -d xpu --precision <dtype> --channels-last --bs <batch_size> --test <eval|train>`
  
